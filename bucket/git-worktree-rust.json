@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/git-worktree-rust/releases/download/0.1.0/git-worktree-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      "hash": "4aeff476b86e741867b27c37ba1c2ae1f5995087560f1ac96116fa05a73353d0"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/git-worktree-rust/releases/download/0.1.0/git-worktree-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+      "hash": "e11edb08a6a3400cdd1cbbbe1ac4ee5c5addb246491c4b598a7e9bda58cffb3a"
     }
   },
   "bin": "git-worktree.exe",
