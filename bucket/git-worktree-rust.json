@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "description": "Audit git worktrees: check whether their branches are merged into main, clean merged ones, add, remove, list, prune and open worktrees.",
+  "homepage": "https://github.com/jeffersongoncalves/git-worktree-rust",
+  "license": "MIT",
+  "notes": "Installs as `git-worktree`. Run `composer global remove jeffersongoncalves/git-worktree-cli` first if you have the PHP version.",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/jeffersongoncalves/git-worktree-rust/releases/download/0.1.0/git-worktree-rust-0.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "arm64": {
+      "url": "https://github.com/jeffersongoncalves/git-worktree-rust/releases/download/0.1.0/git-worktree-rust-0.1.0-aarch64-pc-windows-msvc.zip",
+      "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "bin": "git-worktree.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/jeffersongoncalves/git-worktree-rust/releases/download/$version/git-worktree-rust-$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/jeffersongoncalves/git-worktree-rust/releases/download/$version/git-worktree-rust-$version-aarch64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "$url.sha256"
+    }
+  }
+}
