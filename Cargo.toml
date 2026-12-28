@@ -1,6 +1,6 @@
 [package]
 name = "git-worktree-rust"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.85"
 description = "Audit git worktrees: check whether their branches are merged into main, clean merged ones, add, remove, list, prune and open worktrees."
